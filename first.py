@@ -37,7 +37,7 @@ print("Size:", d2_array.size)
 print("Shape:", d2_array.shape)
 
 # d3_array=np.array([
-#     [
+#     [0
 #       [1,2,3],
 #       [4,5,6],
 #       [6,7,8] 
