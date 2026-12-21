@@ -1,0 +1,186 @@
+PYTHON AND DATA CONCEPTS – THEORY AND DEFINITIONS
+================================================
+
+1. NUMPY
+
+Definition:
+NumPy (Numerical Python) is a Python library used to perform numerical calculations and work with arrays. It helps us store, manage, and manipulate large amounts of numerical data efficiently.
+
+In simple words:
+NumPy is a Python library that allows us to work with multiple numbers in a single array and perform mathematical operations easily and quickly.
+
+Created:
+NumPy was officially released in 2006. Travis Oliphant led its development.
+
+Main uses of NumPy:
+- Creating arrays.
+- Performing mathematical calculations.
+- Handling large amounts of numerical data.
+- Working with one-dimensional and multidimensional arrays.
+- Supporting data analysis and machine learning.
+
+Important NumPy concepts:
+- array(): Creates an array.
+- ndim: Checks the number of dimensions.
+- shape: Checks the dimensions (such as rows and columns).
+- size: Counts the total number of elements.
+- dtype: Checks the data type of the elements.
+- reshape(): Changes the shape of an array.
+- arange(): Creates a sequence of numbers.
+- zeros(): Creates an array filled with zeros.
+- ones(): Creates an array filled with ones.
+
+Example:
+    import numpy as np
+
+    numbers = np.array([10, 20, 30, 40, 50])
+    print(numbers)
+    print(np.sum(numbers))
+
+Output:
+    [10 20 30 40 50]
+    150
+
+
+2. LIBRARY
+
+Definition:
+A library is a collection of ready-made code, functions, and modules that developers can use to perform specific tasks without writing everything from the beginning.
+
+In simple words:
+A library gives us ready-made tools that we can use whenever we need them.
+
+Real-life example:
+Imagine you are building a house. Instead of making every tool yourself, you use ready-made tools such as a hammer, screwdriver, and drill. In the same way, Python libraries provide ready-made code for different tasks.
+
+Examples:
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+
+
+3. FRAMEWORK
+
+Definition:
+A framework is a pre-built structure that provides tools, rules, and guidelines for developing applications or software.
+
+In simple words:
+A framework gives us a ready-made structure that we follow when building an application.
+
+Real-life example:
+Imagine you want to build a house. An architect gives you a building plan, and you follow that plan to construct the house. Similarly, a framework provides a structure that developers follow when creating software.
+
+Examples:
+- Django
+- FastAPI
+- Angular
+
+Important difference:
+A library provides code that we call when we need it. A framework controls much of the application flow and calls our code when required. This idea is known as Inversion of Control (IoC).
+
+
+4. DIFFERENCE BETWEEN A LIBRARY AND A FRAMEWORK
+
+Library:
+- Gives us ready-made tools or code.
+- We decide when to use it.
+- We call the library's functions.
+- Example: NumPy.
+
+Framework:
+- Gives us a ready-made structure.
+- It controls much of the application's flow.
+- The framework calls our code at the appropriate time.
+- Example: Django.
+
+Easy way to remember:
+- Library: We use it when we need help with a particular task.
+- Framework: We follow it to build an application.
+
+
+5. DATA MANIPULATION
+
+Definition:
+Data manipulation is the process of changing, organizing, filtering, sorting, or modifying data to make it useful and easier to understand.
+
+In simple words:
+Data manipulation means arranging raw data into a meaningful format so that we can analyze and understand it easily.
+
+Real-life example:
+Imagine you have student records:
+
+    Name       Marks
+    Ram        45
+    Shyam      85
+    Hari       65
+
+You might:
+- Find students who scored above 60.
+- Sort students according to their marks.
+- Calculate the average marks.
+- Remove duplicate records.
+
+These are examples of data manipulation.
+
+Python libraries commonly used for data manipulation:
+- Pandas
+- NumPy
+
+
+6. CLOUD COMPUTING
+
+Definition:
+Cloud computing is the process of storing, managing, and accessing data, applications, and computing services over the internet instead of relying only on your own computer.
+
+In simple words:
+Cloud computing means using the internet to store data and access computing services from different devices and locations.
+
+Real-life example:
+Imagine you have 100 photos on your mobile phone and upload them to Google Drive.
+- Your photos are stored online.
+- You can access them from another computer or mobile device.
+- You can share them through the internet.
+- You do not need to keep the only copy on your phone.
+
+Examples of cloud computing services:
+- Google Drive
+- Microsoft Azure
+- Amazon Web Services (AWS)
+- Dropbox
+
+Types of cloud computing services:
+
+IaaS (Infrastructure as a Service):
+Provides computing infrastructure such as virtual servers, storage, and networking.
+
+PaaS (Platform as a Service):
+Provides a platform and tools for developers to build, test, and deploy applications.
+
+SaaS (Software as a Service):
+Provides software that people can use over the internet, often through a web browser.
+
+
+7. QUICK REVISION
+
+NumPy:
+A Python library used for numerical calculations and working with arrays.
+
+Library:
+A collection of ready-made code that we use to perform specific tasks.
+
+Framework:
+A pre-built structure that guides and supports application development.
+
+Data Manipulation:
+The process of organizing, changing, filtering, and modifying data to make it useful.
+
+Cloud Computing:
+Using internet-based services to store, manage, and access data and applications.
+
+Easy memory tips:
+- NumPy = Working with numbers and arrays.
+- Library = Ready-made tools.
+- Framework = Ready-made structure.
+- Data Manipulation = Organizing and changing data.
+- Cloud Computing = Using computing services over the internet.
